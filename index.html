@@ -374,16 +374,36 @@
         <span class="dial"><svg viewBox="0 0 58 58"><g class="dticks"></g></svg><span class="core">٠١</span></span>
         <h2>الصف الأول</h2><span class="meta">١٣٦ مقطعًا · الكتابان</span><span class="st live">متوفر</span>
       </button>
+      <button class="gcard" type="button" data-grade="2">
+        <span class="dial"><svg viewBox="0 0 58 58"><g class="dticks"></g></svg><span class="core">٠٢</span></span>
+        <h2>الصف الثاني</h2><span class="meta">١٢٣ مقطعًا · الكتابان</span><span class="st live">متوفر</span>
+      </button>
+      <button class="gcard" type="button" data-grade="3">
+        <span class="dial"><svg viewBox="0 0 58 58"><g class="dticks"></g></svg><span class="core">٠٣</span></span>
+        <h2>الصف الثالث</h2><span class="meta">١٠٤ مقاطع · الكتابان</span><span class="st live">متوفر</span>
+      </button>
+      <button class="gcard" type="button" data-grade="4">
+        <span class="dial"><svg viewBox="0 0 58 58"><g class="dticks"></g></svg><span class="core">٠٤</span></span>
+        <h2>الصف الرابع</h2><span class="meta">٧٨ مقطعًا · الكتابان</span><span class="st live">متوفر</span>
+      </button>
+      <button class="gcard" type="button" data-grade="5">
+        <span class="dial"><svg viewBox="0 0 58 58"><g class="dticks"></g></svg><span class="core">٠٥</span></span>
+        <h2>الصف الخامس</h2><span class="meta">٩٥ مقطعًا · الكتابان</span><span class="st live">متوفر</span>
+      </button>
+      <button class="gcard" type="button" data-grade="6">
+        <span class="dial"><svg viewBox="0 0 58 58"><g class="dticks"></g></svg><span class="core">٠٦</span></span>
+        <h2>الصف السادس</h2><span class="meta">١٠٣ مقاطع · الكتابان</span><span class="st live">متوفر</span>
+      </button>
     </div>
     <footer>DESIGNED BY <b>¿IDKSTUDY?</b></footer>
   </section>
 
-  <!-- emar audio: grade 1 lessons view -->
+  <!-- emar audio: grade lessons view -->
   <section class="wrap" id="g1View" hidden>
     <div class="hero-spacer">
       <div class="spacer-tools"><button class="back" id="backBtnG" type="button">رجوع</button></div>
     </div>
-    <h1 class="shelf">الصف الأول</h1>
+    <h1 class="shelf" id="gradeTitle">الصف الأول</h1>
     <div class="tickrule"></div>
     <div id="contStrip" hidden><span id="contTxt"></span><button type="button" id="contBtn">افتح الدرس</button></div>
     <div id="lessonList"></div>
@@ -586,7 +606,16 @@
 
     /* ===== emar audio — grade 1 (data generated from the official CD set) ===== */
     var EMAR_G1 = {"lessons": [{"n": 1, "sb": [["sb-u01-emar.mp3", "Emar", "0:07"], ["sb-u01-ex1.mp3", "Ex. 1", "0:29"], ["sb-u01-ex2.mp3", "Ex. 2", "0:18"], ["sb-u01-ex3-song.mp3", "Ex. 3 · Song", "0:44"], ["sb-u01-ex4.mp3", "Ex. 4", "0:15"]], "wb": [["wb-u01-ex3.mp3", "Ex. 3", "0:29"]]}, {"n": 2, "sb": [["sb-u02-ex1.mp3", "Ex. 1", "0:37"], ["sb-u02-ex2.mp3", "Ex. 2", "0:19"], ["sb-u02-ex5-song.mp3", "Ex. 5 · Song", "1:44"]], "wb": [["wb-u02-ex2.mp3", "Ex. 2", "0:32"], ["wb-u02-ex3.mp3", "Ex. 3", "0:38"]]}, {"n": 3, "sb": [["sb-u03-ex1.mp3", "Ex. 1", "0:27"], ["sb-u03-ex2.mp3", "Ex. 2", "0:12"], ["sb-u03-ex3.mp3", "Ex. 3", "0:17"], ["sb-u03-ex5-song.mp3", "Ex. 5 · Song", "0:46"], ["sb-u03-ex6.mp3", "Ex. 6", "0:13"]], "wb": [["wb-u03-ex1.mp3", "Ex. 1", "0:43"], ["wb-u03-ex5.mp3", "Ex. 5", "0:32"]]}, {"n": 4, "sb": [["sb-u04-ex1.mp3", "Ex. 1", "0:23"], ["sb-u04-ex3.mp3", "Ex. 3", "0:19"], ["sb-u04-ex6.mp3", "Ex. 6", "0:14"]], "wb": [["wb-u04-ex5.mp3", "Ex. 5", "0:35"]]}, {"n": 5, "sb": [["sb-u05-ex1.mp3", "Ex. 1", "0:25"], ["sb-u05-ex3.mp3", "Ex. 3", "0:27"]], "wb": [["wb-u05-rev1-ex1.mp3", "Revision 1 · Ex. 1", "0:34"]]}, {"n": 6, "sb": [["sb-u06-ex1.mp3", "Ex. 1", "0:36"], ["sb-u06-ex2.mp3", "Ex. 2", "0:21"], ["sb-u06-ex3.mp3", "Ex. 3", "0:20"], ["sb-u06-ex5.mp3", "Ex. 5", "0:11"], ["sb-u06-ex7-song.mp3", "Ex. 7 · Song", "1:20"]], "wb": [["wb-u06-ex3.mp3", "Ex. 3", "0:32"], ["wb-u06-ex5.mp3", "Ex. 5", "0:38"]]}, {"n": 7, "sb": [["sb-u07-ex1.mp3", "Ex. 1", "0:41"], ["sb-u07-ex2.mp3", "Ex. 2", "0:28"], ["sb-u07-ex4.mp3", "Ex. 4", "1:15"], ["sb-u07-ex4-song.mp3", "Ex. 4 · Song", "1:15"], ["sb-u07-ex6.mp3", "Ex. 6", "0:11"]], "wb": [["wb-u07-ex1.mp3", "Ex. 1", "0:44"], ["wb-u07-ex3.mp3", "Ex. 3", "0:58"]]}, {"n": 8, "sb": [["sb-u08-ex1.mp3", "Ex. 1", "0:34"], ["sb-u08-ex2.mp3", "Ex. 2", "0:29"], ["sb-u08-ex4-song.mp3", "Ex. 4 · Song", "1:12"], ["sb-u08-ex5.mp3", "Ex. 5", "0:13"]], "wb": [["wb-u08-ex1.mp3", "Ex. 1", "0:47"], ["wb-u08-ex3.mp3", "Ex. 3", "0:44"]]}, {"n": 9, "sb": [["sb-u09-ex1.mp3", "Ex. 1", "0:42"], ["sb-u09-ex2.mp3", "Ex. 2", "0:18"], ["sb-u09-ex4-song.mp3", "Ex. 4 · Song", "1:10"], ["sb-u09-ex5.mp3", "Ex. 5", "0:12"]], "wb": [["wb-u09-ex2.mp3", "Ex. 2", "0:34"]]}, {"n": 10, "sb": [["sb-u10-ex1.mp3", "Ex. 1", "0:18"], ["sb-u10-ex2.mp3", "Ex. 2", "0:26"]], "wb": [["wb-u10-rev2-ex1.mp3", "Revision 2 · Ex. 1", "0:35"], ["wb-u10-rev2-ex2.mp3", "Revision 2 · Ex. 2", "0:42"]]}, {"n": 11, "sb": [["sb-u11-ex1.mp3", "Ex. 1", "0:29"], ["sb-u11-ex2.mp3", "Ex. 2", "0:20"], ["sb-u11-ex3.mp3", "Ex. 3", "0:14"], ["sb-u11-ex5.mp3", "Ex. 5", "0:13"]], "wb": [["wb-u11-ex1.mp3", "Ex. 1", "0:33"]]}, {"n": 12, "sb": [["sb-u12-ex1.mp3", "Ex. 1", "0:36"], ["sb-u12-ex2.mp3", "Ex. 2", "0:20"], ["sb-u12-ex4.mp3", "Ex. 4", "0:22"], ["sb-u12-ex5.mp3", "Ex. 5", "0:13"], ["sb-u12-ex7-song.mp3", "Ex. 7 · Song", "0:27"]], "wb": [["wb-u12-ex1.mp3", "Ex. 1", "0:31"]]}, {"n": 13, "sb": [["sb-u13-ex1.mp3", "Ex. 1", "0:38"], ["sb-u13-ex2.mp3", "Ex. 2", "0:27"], ["sb-u13-ex5song.mp3", "Ex. 5 · Song", "0:48"], ["sb-u13-ex6.mp3", "Ex. 6", "0:18"]], "wb": [["wb-u13-ex1.mp3", "Ex. 1", "1:05"]]}, {"n": 14, "sb": [["sb-u14-ex1.mp3", "Ex. 1", "0:42"], ["sb-u14-ex2.mp3", "Ex. 2", "0:20"], ["sb-u14-ex6.mp3", "Ex. 6", "0:19"]], "wb": [["wb-u14-ex2.mp3", "Ex. 2", "0:31"], ["wb-u14-ex4.mp3", "Ex. 4", "0:32"]]}, {"n": 15, "sb": [["sb-u15-ex3.mp3", "Ex. 3", "0:33"], ["sb-u15-ex4.mp3", "Ex. 4", "0:33"]], "wb": [["wb-u15-rev3-ex3.mp3", "Revision 3 · Ex. 3", "0:43"], ["wb-u15-rev3-ex5.mp3", "Revision 3 · Ex. 5", "0:34"]]}, {"n": 16, "sb": [["sb-u16-ex1.mp3", "Ex. 1", "0:49"], ["sb-u16-ex2.mp3", "Ex. 2", "0:24"], ["sb-u16-ex3.mp3", "Ex. 3", "0:20"], ["sb-u16-ex5.mp3", "Ex. 5", "0:17"]], "wb": [["wb-u16-ex3.mp3", "Ex. 3", "0:44"]]}, {"n": 17, "sb": [["sb-u17-ex1.mp3", "Ex. 1", "1:01"], ["sb-u17-ex2.mp3", "Ex. 2", "0:22"], ["sb-u17-ex4.mp3", "Ex. 4", "1:57"], ["sb-u17-ex4-song.mp3", "Ex. 4 · Song", "1:57"], ["sb-u17-ex5.mp3", "Ex. 5", "0:20"], ["sb-u17-ex6.mp3", "Ex. 6", "0:16"], ["sb-u17-ex7.mp3", "Ex. 7", "0:20"]], "wb": [["wb-u17-ex1.mp3", "Ex. 1", "0:30"], ["wb-u17-ex6.mp3", "Ex. 6", "0:27"]]}, {"n": 18, "sb": [["sb-u18-ex1.mp3", "Ex. 1", "0:27"], ["sb-u18-ex2.mp3", "Ex. 2", "0:24"], ["sb-u18-ex5.mp3", "Ex. 5", "0:16"]], "wb": [["wb-u18-ex3.mp3", "Ex. 3", "1:01"]]}, {"n": 19, "sb": [["sb-u19-ex1.mp3", "Ex. 1", "0:49"], ["sb-u19-ex2.mp3", "Ex. 2", "0:20"], ["sb-u19-ex3.mp3", "Ex. 3", "0:16"], ["sb-u19-ex5.mp3", "Ex. 5", "0:16"]], "wb": [["wb-u19-ex3.mp3", "Ex. 3", "0:44"]]}, {"n": 20, "sb": [["sb-u20-ex2.mp3", "Ex. 2", "0:28"]], "wb": [["wb-u20-rev4-ex4.mp3", "Revision 4 · Ex. 4", "0:40"]]}, {"n": 21, "sb": [["sb-u21-ex1.mp3", "Ex. 1", "1:10"], ["sb-u21-ex2.mp3", "Ex. 2", "0:22"], ["sb-u21-ex6.mp3", "Ex. 6", "0:13"]], "wb": [["wb-u21-ex2.mp3", "Ex. 2", "0:36"]]}, {"n": 22, "sb": [["sb-u22-ex1.mp3", "Ex. 1", "0:37"], ["sb-u22-ex2.mp3", "Ex. 2", "0:19"], ["sb-u22-ex4-song.mp3", "Ex. 4 · Song", "0:51"], ["sb-u22-ex5.mp3", "Ex. 5", "0:17"]], "wb": [["wb-u22-ex1.mp3", "Ex. 1", "0:43"]]}, {"n": 23, "sb": [["sb-u23-ex1.mp3", "Ex. 1", "0:36"], ["sb-u23-ex2.mp3", "Ex. 2", "0:25"], ["sb-u23-ex5.mp3", "Ex. 5", "0:16"]], "wb": [["wb-u23-ex1.mp3", "Ex. 1", "0:29"]]}, {"n": 24, "sb": [["sb-u24-ex1.mp3", "Ex. 1", "0:29"], ["sb-u24-ex2.mp3", "Ex. 2", "0:20"], ["sb-u24-ex5.mp3", "Ex. 5", "0:25"], ["sb-u24-ex6-song.mp3", "Ex. 6 · Song", "0:50"]], "wb": [["wb-u24-ex3.mp3", "Ex. 3", "0:34"]]}, {"n": 25, "sb": [["sb-u25-ex1.mp3", "Ex. 1", "0:30"], ["sb-u25-ex5-song.mp3", "Ex. 5 · Song", "1:08"]], "wb": [["wb-u25-rev5-ex1.mp3", "Revision 5 · Ex. 1", "0:38"]]}], "phonics": [{"k": 1, "tracks": [["sb-phonics1-ex1.mp3", "Ex. 1", "0:13"], ["sb-phonics1-ex2.mp3", "Ex. 2", "0:30"]]}, {"k": 2, "tracks": [["sb-phonics2-ex1.mp3", "Ex. 1", "0:15"], ["sb-phonics2-ex2.mp3", "Ex. 2", "0:33"]]}, {"k": 3, "tracks": [["sb-phonics3-ex1.mp3", "Ex. 1", "0:14"], ["sb-phonics3-ex2.mp3", "Ex. 2", "0:24"]]}, {"k": 4, "tracks": [["sb-phonics4-ex1.mp3", "Ex. 1", "0:14"], ["sb-phonics4-ex2.mp3", "Ex. 2", "0:32"]]}], "stories": [["sb-story1-bumbo.mp3", "Story 1 · Bumbo", "2:58"], ["sb-story2-little-red-riding-hood.mp3", "Story 2 · Little Red Riding Hood", "3:36"]], "wbIntro": ["wb-intro.mp3", "Intro", "0:08"]};
+    var EMAR_G2 = {"lessons":[{"n":1,"sb":[["sb-u01-ex1.mp3","Ex. 1","0:38"],["sb-u01-ex4.mp3","Ex. 4","0:48"],["sb-u01-ex5.mp3","Ex. 5","0:17"]],"wb":[["wb-u01-ex3.mp3","Ex. 3","0:30"]]},{"n":2,"sb":[["sb-u02-ex1.mp3","Ex. 1","0:44"],["sb-u02-ex2.mp3","Ex. 2","0:26"],["sb-u02-ex3.mp3","Ex. 3","0:23"],["sb-u02-ex6.mp3","Ex. 6","0:21"]],"wb":[["wb-u02-ex5.mp3","Ex. 5","0:39"],["wb-u02-ex2.mp3","Ex. 2","0:40"]]},{"n":3,"sb":[["sb-u03-ex1.mp3","Ex. 1","0:51"],["sb-u03-ex2.mp3","Ex. 2","0:21"],["sb-u03-ex4.mp3","Ex. 4","1:35"],["sb-u03-ex5.mp3","Ex. 5","0:17"]],"wb":[["wb-u03-ex3.mp3","Ex. 3","0:41"]]},{"n":4,"sb":[["sb-u04-ex1.mp3","Ex. 1","0:29"],["sb-u04-ex2.mp3","Ex. 2","0:25"],["sb-u04-ex4.mp3","Ex. 4","1:48"],["sb-u04-ex5.mp3","Ex. 5","0:18"]],"wb":[["wb-u04-ex3.mp3","Ex. 3","0:35"],["wb-u04-ex5.mp3","Ex. 5","0:27"]]},{"n":5,"sb":[["sb-u05-ex1.mp3","Ex. 1","0:38"]],"wb":[["wb-u05-rev1-ex1.mp3","Revision 1 · Ex. 1","0:41"]]},{"n":6,"sb":[["sb-u06-ex1.mp3","Ex. 1","0:41"],["sb-u06-ex2.mp3","Ex. 2","0:21"],["sb-u06-ex3.mp3","Ex. 3","0:17"],["sb-u06-ex5.mp3","Ex. 5","2:00"],["sb-u06-ex6.mp3","Ex. 6","0:19"]],"wb":[["wb-u06-ex3.mp3","Ex. 3","0:34"]]},{"n":7,"sb":[["sb-u07-ex1.mp3","Ex. 1","0:37"],["sb-u07-ex2.mp3","Ex. 2","0:20"],["sb-u07-ex3.mp3","Ex. 3","0:31"],["sb-u07-ex5.mp3","Ex. 5","1:16"],["sb-u07-ex6.mp3","Ex. 6","0:19"]],"wb":[["wb-u07-ex4.mp3","Ex. 4","0:46"]]},{"n":8,"sb":[["sb-u08-ex1.mp3","Ex. 1","0:49"],["sb-u08-ex2.mp3","Ex. 2","0:24"],["sb-u08-ex3.mp3","Ex. 3","0:29"],["sb-u08-ex6.mp3","Ex. 6","0:18"]],"wb":[["wb-u08-ex1.mp3","Ex. 1","0:40"],["wb-u08-ex5.mp3","Ex. 5","0:31"]]},{"n":9,"sb":[["sb-u09-ex1.mp3","Ex. 1","0:45"],["sb-u09-ex2.mp3","Ex. 2","0:14"],["sb-u09-ex5.mp3","Ex. 5","0:19"]],"wb":[["wb-u09-ex2.mp3","Ex. 2","0:33"]]},{"n":10,"sb":[["sb-u10-ex1.mp3","Ex. 1","0:30"]],"wb":[]},{"n":11,"sb":[["sb-u11-ex1.mp3","Ex. 1","1:07"],["sb-u11-ex4.mp3","Ex. 4","0:52"],["sb-u11-ex5.mp3","Ex. 5","0:26"]],"wb":[["wb-u11-ex3.mp3","Ex. 3","0:39"]]},{"n":12,"sb":[["sb-u12-ex1.mp3","Ex. 1","0:54"],["sb-u12-ex5.mp3","Ex. 5","0:24"]],"wb":[["wb-u12-ex1.mp3","Ex. 1","0:38"]]},{"n":13,"sb":[["sb-u13-ex1.mp3","Ex. 1","1:12"],["sb-u13-ex2.mp3","Ex. 2","0:28"],["sb-u13-ex5.mp3","Ex. 5","0:26"]],"wb":[["wb-u13-ex1.mp3","Ex. 1","0:40"]]},{"n":14,"sb":[["sb-u14-ex1.mp3","Ex. 1","0:41"],["sb-u14-ex2.mp3","Ex. 2","0:29"],["sb-u14-ex4.mp3","Ex. 4","1:29"],["sb-u14-ex5.mp3","Ex. 5","0:26"]],"wb":[["wb-u14-ex1.mp3","Ex. 1","0:45"]]},{"n":15,"sb":[["sb-u15-ex1.mp3","Ex. 1","0:29"],["sb-u15-ex2.mp3","Ex. 2","0:23"]],"wb":[["wb-u15-rev3-ex3.mp3","Revision 3 · Ex. 3","0:40"]]},{"n":16,"sb":[["sb-u16-ex1.mp3","Ex. 1","0:35"],["sb-u16-ex4.mp3","Ex. 4","0:56"],["sb-u16-ex5.mp3","Ex. 5","0:24"]],"wb":[["wb-u16-ex3.mp3","Ex. 3","0:33"]]},{"n":17,"sb":[["sb-u17-ex1.mp3","Ex. 1","0:46"],["sb-u17-ex4.mp3","Ex. 4","0:35"],["sb-u17-ex5.mp3","Ex. 5","0:29"]],"wb":[["wb-u17-ex2.mp3","Ex. 2","0:45"]]},{"n":18,"sb":[["sb-u18-ex1.mp3","Ex. 1","1:01"],["sb-u18-ex2.mp3","Ex. 2","0:24"],["sb-u18-ex4.mp3","Ex. 4","1:11"],["sb-u18-ex5.mp3","Ex. 5","0:27"]],"wb":[["wb-u18-ex1.mp3","Ex. 1","1:04"]]},{"n":19,"sb":[["sb-u19-ex1.mp3","Ex. 1","0:41"],["sb-u19-ex3.mp3","Ex. 3","0:32"],["sb-u19-ex5.mp3","Ex. 5","0:26"]],"wb":[["wb-u19-ex2.mp3","Ex. 2","0:29"]]},{"n":20,"sb":[["sb-u20-ex3.mp3","Ex. 3","0:42"],["sb-u20-ex4.mp3","Ex. 4","0:23"]],"wb":[["wb-u20-rev4-ex3.mp3","Revision 4 · Ex. 3","0:49"]]},{"n":21,"sb":[["sb-u21-ex1.mp3","Ex. 1","1:00"],["sb-u21-ex2.mp3","Ex. 2","0:27"],["sb-u21-ex5.mp3","Ex. 5","0:27"]],"wb":[["wb-u21-ex1.mp3","Ex. 1","0:37"]]},{"n":22,"sb":[["sb-u22-ex1.mp3","Ex. 1","0:35"],["sb-u22-ex3.mp3","Ex. 3","0:23"],["sb-u22-ex4.mp3","Ex. 4","0:58"]],"wb":[["wb-u22-ex1.mp3","Ex. 1","0:54"]]},{"n":23,"sb":[["sb-u23-ex1.mp3","Ex. 1","0:51"],["sb-u23-ex2.mp3","Ex. 2","0:23"],["sb-u23-ex4.mp3","Ex. 4","2:31"],["sb-u23-ex5.mp3","Ex. 5","0:22"]],"wb":[["wb-u23-ex1.mp3","Ex. 1","0:54"],["wb-u23-ex3.mp3","Ex. 3","0:39"]]},{"n":24,"sb":[["sb-u24-ex1.mp3","Ex. 1","0:56"],["sb-u24-ex4.mp3","Ex. 4","1:06"]],"wb":[["wb-u24-ex1.mp3","Ex. 1","0:39"],["wb-u24-ex4.mp3","Ex. 4","0:38"]]},{"n":25,"sb":[["sb-u25-ex3.mp3","Ex. 3","0:21"]],"wb":[["wb-u25-rev5-ex1.mp3","Revision 5 · Ex. 1","0:34"]]}],"phonics":[{"k":1,"tracks":[["sb-phonics1-ex1.mp3","Ex. 1","0:29"],["sb-phonics1-ex2.mp3","Ex. 2","0:28"],["sb-phonics1-ex3.mp3","Ex. 3","0:29"]]},{"k":2,"tracks":[["sb-phonics2-ex1.mp3","Ex. 1","0:30"],["sb-phonics2-ex2.mp3","Ex. 2","0:27"],["sb-phonics2-ex3.mp3","Ex. 3","0:24"]]},{"k":3,"tracks":[["sb-phonics3-ex1.mp3","Ex. 1","0:30"],["sb-phonics3-ex2.mp3","Ex. 2","0:28"],["sb-phonics3-ex3.mp3","Ex. 3","0:26"]]},{"k":4,"tracks":[["sb-phonics4-ex1.mp3","Ex. 1","0:30"],["sb-phonics4-ex2.mp3","Ex. 2","0:25"],["sb-phonics4-ex3.mp3","Ex. 3","0:21"]]},{"k":5,"tracks":[["sb-phonics5-ex1.mp3","Ex. 1","0:30"],["sb-phonics5-ex2.mp3","Ex. 2","0:26"],["sb-phonics5-ex3.mp3","Ex. 3","0:40"]]}],"stories":[["sb-story1-the-farmer.mp3","Story 1 · The Farmer","1:51"],["sb-story2-the-tortoise.mp3","Story 2 · The Tortoise","2:11"]],"wbIntro":["wb-intro.mp3","Intro","0:08"]};
+    var EMAR_G3 = {"lessons":[{"n":1,"sb":[["sb-u01-ex1.mp3","Ex. 1","1:32"],["sb-u01-ex3.mp3","Ex. 3","0:24"],["sb-u01-ex5.mp3","Ex. 5","1:37"],["sb-u01-ex6.mp3","Ex. 6","0:19"]],"wb":[["wb-u01-ex3.mp3","Ex. 3","0:48"]]},{"n":2,"sb":[["sb-u02-ex1.mp3","Ex. 1","1:01"],["sb-u02-ex4.mp3","Ex. 4","0:27"],["sb-u02-ex5.mp3","Ex. 5","0:19"]],"wb":[["wb-u02-ex1.mp3","Ex. 1","0:46"]]},{"n":3,"sb":[["sb-u03-ex1.mp3","Ex. 1","1:10"],["sb-u03-ex5.mp3","Ex. 5","1:04"],["sb-u03-ex6.mp3","Ex. 6","0:18"]],"wb":[["wb-u03-ex2.mp3","Ex. 2","1:07"]]},{"n":4,"sb":[["sb-u04-ex1.mp3","Ex. 1","1:01"],["sb-u04-ex3.mp3","Ex. 3","0:19"],["sb-u04-ex4.mp3","Ex. 4","0:31"],["sb-u04-ex5.mp3","Ex. 5","0:55"],["sb-u04-ex6.mp3","Ex. 6","0:17"]],"wb":[["wb-u04-ex4.mp3","Ex. 4","0:31"]]},{"n":5,"sb":[["sb-u05-ex2.mp3","Ex. 2","0:29"],["sb-u05-ex3.mp3","Ex. 3","0:22"]],"wb":[["wb-u05-rev1-ex3.mp3","Revision 1 · Ex. 3","0:46"]]},{"n":6,"sb":[["sb-u06-ex1.mp3","Ex. 1","0:41"],["sb-u06-ex4.mp3","Ex. 4","0:29"],["sb-u06-ex6.mp3","Ex. 6","1:27"],["sb-u06-ex7.mp3","Ex. 7","0:18"]],"wb":[["wb-u06-ex3.mp3","Ex. 3","0:37"]]},{"n":7,"sb":[["sb-u07-ex1.mp3","Ex. 1","1:00"],["sb-u07-ex3.mp3","Ex. 3","0:21"],["sb-u07-ex6.mp3","Ex. 6","0:17"]],"wb":[["wb-u07-ex1.mp3","Ex. 1","0:39"]]},{"n":8,"sb":[["sb-u08-ex1.mp3","Ex. 1","0:39"],["sb-u08-ex4.mp3","Ex. 4","0:17"],["sb-u08-ex5.mp3","Ex. 5","0:48"],["sb-u08-ex6.mp3","Ex. 6","0:17"]],"wb":[["wb-u08-ex4.mp3","Ex. 4","0:44"]]},{"n":9,"sb":[["sb-u09-ex1.mp3","Ex. 1","0:48"],["sb-u09-ex3.mp3","Ex. 3","0:31"],["sb-u09-ex6.mp3","Ex. 6","0:18"]],"wb":[["wb-u09-ex1.mp3","Ex. 1","0:58"]]},{"n":10,"sb":[["sb-u10-ex2.mp3","Ex. 2","0:31"],["sb-u10-ex4.mp3","Ex. 4","0:19"],["sb-u10-ex5.mp3","Ex. 5","0:39"]],"wb":[["wb-u10-rev2-ex6.mp3","Revision 2 · Ex. 6","0:50"]]},{"n":11,"sb":[["sb-u11-ex1.mp3","Ex. 1","0:46"],["sb-u11-ex4.mp3","Ex. 4","0:26"],["sb-u11-ex6.mp3","Ex. 6","0:20"]],"wb":[["wb-u11-ex2.mp3","Ex. 2","0:46"]]},{"n":12,"sb":[["sb-u12-ex1.mp3","Ex. 1","1:11"],["sb-u12-ex5.mp3","Ex. 5","0:19"]],"wb":[["wb-u12-ex4.mp3","Ex. 4","0:37"]]},{"n":13,"sb":[["sb-u13-ex1.mp3","Ex. 1","1:03"],["sb-u13-ex5.mp3","Ex. 5","1:00"],["sb-u13-ex6.mp3","Ex. 6","0:18"]],"wb":[["wb-u13-ex1.mp3","Ex. 1","0:33"],["wb-u13-ex5.mp3","Ex. 5","0:38"]]},{"n":14,"sb":[["sb-u14-ex1.mp3","Ex. 1","0:42"],["sb-u14-ex4.mp3","Ex. 4","1:13"],["sb-u14-ex5.mp3","Ex. 5","0:19"]],"wb":[["wb-u14-ex3.mp3","Ex. 3","0:48"]]},{"n":15,"sb":[["sb-u15-ex1.mp3","Ex. 1","0:42"],["sb-u15-ex3.mp3","Ex. 3","0:25"],["sb-u15-ex5.mp3","Ex. 5","0:19"]],"wb":[["wb-u15-rev3-ex2.mp3","Revision 3 · Ex. 2","0:43"]]},{"n":16,"sb":[["sb-u16-ex1.mp3","Ex. 1","1:06"],["sb-u16-ex5.mp3","Ex. 5","0:37"],["sb-u16-ex6.mp3","Ex. 6","0:18"]],"wb":[["wb-u16-ex1.mp3","Ex. 1","0:38"]]},{"n":17,"sb":[["sb-u17-ex1.mp3","Ex. 1","1:33"],["sb-u17-ex4.mp3","Ex. 4","0:32"],["sb-u17-ex6.mp3","Ex. 6","0:19"]],"wb":[["wb-u17-ex2.mp3","Ex. 2","0:52"]]},{"n":18,"sb":[["sb-u18-ex1.mp3","Ex. 1","0:55"],["sb-u18-ex5.mp3","Ex. 5","0:33"],["sb-u18-ex6.mp3","Ex. 6","0:18"]],"wb":[["wb-u18-ex2.mp3","Ex. 2","0:50"],["wb-u18-ex5.mp3","Ex. 5","0:31"]]},{"n":19,"sb":[["sb-u19-ex1.mp3","Ex. 1","0:47"],["sb-u19-ex4.mp3","Ex. 4","0:30"],["sb-u19-ex5.mp3","Ex. 5","0:59"],["sb-u19-ex6.mp3","Ex. 6","0:19"]],"wb":[["wb-u19-ex1.mp3","Ex. 1","0:42"]]},{"n":20,"sb":[["sb-u20-ex4.mp3","Ex. 4","0:21"]],"wb":[["wb-u20-rev4-ex2.mp3","Revision 4 · Ex. 2","0:56"]]},{"n":21,"sb":[["sb-u21-ex1.mp3","Ex. 1","0:53"],["sb-u21-ex4.mp3","Ex. 4","0:30"],["sb-u21-ex6.mp3","Ex. 6","0:19"]],"wb":[["wb-u21-ex1.mp3","Ex. 1","0:48"]]},{"n":22,"sb":[["sb-u22-ex1.mp3","Ex. 1","1:11"],["sb-u22-ex3.mp3","Ex. 3","0:50"],["sb-u22-ex5.mp3","Ex. 5","0:19"]],"wb":[["wb-u22-ex1.mp3","Ex. 1","0:50"]]},{"n":23,"sb":[["sb-u23-ex1.mp3","Ex. 1","1:02"],["sb-u23-ex6.mp3","Ex. 6","0:18"]],"wb":[["wb-u23-ex1.mp3","Ex. 1","0:58"]]},{"n":24,"sb":[["sb-u24-ex1.mp3","Ex. 1","1:15"],["sb-u24-ex5.mp3","Ex. 5","1:51"],["sb-u24-ex6.mp3","Ex. 6","0:19"]],"wb":[["wb-u24-ex2.mp3","Ex. 2","0:50"]]},{"n":25,"sb":[["sb-u25-ex1.mp3","Ex. 1","0:37"],["sb-u25-ex5.mp3","Ex. 5","0:21"]],"wb":[["wb-u25-rev5-ex3.mp3","Revision 5 · Ex. 3","0:39"]]}],"stories":[["sb-story1-samir-and-the-brids.mp3","Story 1 · Samir and the Brids","2:55"],["sb-story2-the-magic-paintbrush.mp3","Story 2 · The Magic Paintbrush","2:35"]]};
+    var EMAR_G4 = {"lessons":[{"n":1,"sb":[["sb-u01-emar.mp3","Emar","0:06"],["sb-u01-ex1.mp3","Ex. 1","0:48"],["sb-u01-ex2.mp3","Ex. 2","0:54"]],"wb":[["wb-u01-ex5.mp3","Ex. 5","0:43"]]},{"n":2,"sb":[["sb-u02-ex1.mp3","Ex. 1","0:48"],["sb-u02-ex2.mp3","Ex. 2","0:30"]],"wb":[["wb-u02-ex3.mp3","Ex. 3","0:51"],["wb-u02-ex4.mp3","Ex. 4","1:04"]]},{"n":3,"sb":[["sb-u03-ex1.mp3","Ex. 1","0:52"],["sb-u03-ex2.mp3","Ex. 2","0:51"]],"wb":[["wb-u03-ex3.mp3","Ex. 3","0:29"],["wb-u03-ex6.mp3","Ex. 6","0:52"]]},{"n":4,"sb":[["sb-u04-ex1.mp3","Ex. 1","0:54"],["sb-u04-ex2.mp3","Ex. 2","0:50"],["sb-u04-ex3.mp3","Ex. 3","0:21"]],"wb":[["wb-u04-ex4.mp3","Ex. 4","0:36"]]},{"n":5,"sb":[["sb-u05-ex1.mp3","Ex. 1","0:58"],["sb-u05-ex2.mp3","Ex. 2","1:10"]],"wb":[["wb-u05-ex4.mp3","Ex. 4","0:29"]]},{"n":6,"sb":[["sb-u06-ex1.mp3","Ex. 1","0:40"],["sb-u06-ex2.mp3","Ex. 2","0:22"],["sb-u06-ex3.mp3","Ex. 3","0:20"]],"wb":[["wb-u06-ex4.mp3","Ex. 4","0:33"],["wb-u06-ex5.mp3","Ex. 5","0:29"]]},{"n":7,"sb":[["sb-u07-ex1.mp3","Ex. 1","0:50"],["sb-u07-ex2.mp3","Ex. 2","0:31"],["sb-u07-ex3.mp3","Ex. 3","0:21"]],"wb":[["wb-u07-ex3.mp3","Ex. 3","0:50"],["wb-u07-ex4.mp3","Ex. 4","0:53"]]},{"n":8,"sb":[["sb-u08-ex1.mp3","Ex. 1","0:39"],["sb-u08-ex2.mp3","Ex. 2","0:30"]],"wb":[["wb-u08-ex6.mp3","Ex. 6","0:48"]]},{"n":9,"sb":[["sb-u09-ex1.mp3","Ex. 1","0:17"],["sb-u09-ex2.mp3","Ex. 2","0:28"]],"wb":[["wb-u09-ex4.mp3","Ex. 4","0:35"]]},{"n":10,"sb":[["sb-u10-ex1.mp3","Ex. 1","0:25"],["sb-u10-ex2.mp3","Ex. 2","0:25"],["sb-u10-ex3.mp3","Ex. 3","0:22"]],"wb":[["wb-u10-ex1.mp3","Ex. 1","0:25"]]},{"n":11,"sb":[["sb-u11-ex1.mp3","Ex. 1","0:34"],["sb-u11-ex2.mp3","Ex. 2","0:33"],["sb-u11-ex3.mp3","Ex. 3","0:21"]],"wb":[["wb-u11-ex6.mp3","Ex. 6","0:36"]]},{"n":12,"sb":[["sb-u12-ex1.mp3","Ex. 1","0:44"],["sb-u12-ex2.mp3","Ex. 2","0:35"]],"wb":[["wb-u12-ex4.mp3","Ex. 4","0:57"],["wb-u12-ex7.mp3","Ex. 7","0:34"]]},{"n":13,"sb":[["sb-u13-ex1.mp3","Ex. 1","0:34"],["sb-u13-ex2.mp3","Ex. 2","0:34"],["sb-u13-ex3.mp3","Ex. 3","0:21"]],"wb":[["wb-u13-ex3.mp3","Ex. 3","0:32"]]},{"n":14,"sb":[["sb-u14-ex1.mp3","Ex. 1","0:40"],["sb-u14-ex2.mp3","Ex. 2","0:44"]],"wb":[["wb-u14-ex5.mp3","Ex. 5","0:43"]]},{"n":15,"sb":[["sb-u15-ex1.mp3","Ex. 1","1:00"],["sb-u15-ex2.mp3","Ex. 2","1:02"],["sb-u15-ex3.mp3","Ex. 3","0:22"]],"wb":[["wb-u15-ex6.mp3","Ex. 6","0:30"]]},{"n":16,"sb":[["sb-u16-ex1.mp3","Ex. 1","1:22"],["sb-u16-ex2.mp3","Ex. 2","0:40"]],"wb":[["wb-u16-ex3.mp3","Ex. 3","0:42"]]},{"n":17,"sb":[["sb-u17-ex1.mp3","Ex. 1","0:29"],["sb-u17-ex2.mp3","Ex. 2","0:30"]],"wb":[["wb-u17-ex3.mp3","Ex. 3","0:35"],["wb-u17-ex5.mp3","Ex. 5","0:50"]]},{"n":18,"sb":[["sb-u18-ex1.mp3","Ex. 1","0:25"],["sb-u18-ex2.mp3","Ex. 2","0:22"],["sb-u18-ex3.mp3","Ex. 3","0:20"]],"wb":[["wb-u18-ex3.mp3","Ex. 3","0:33"],["wb-u18-ex4.mp3","Ex. 4","0:36"]]},{"n":19,"sb":[["sb-u19-ex1.mp3","Ex. 1","0:30"],["sb-u19-ex2.mp3","Ex. 2","0:30"]],"wb":[["wb-u19-ex5.mp3","Ex. 5","0:36"]]},{"n":20,"sb":[["sb-u20-ex1.mp3","Ex. 1","0:35"],["sb-u20-ex2.mp3","Ex. 2","0:28"]],"wb":[["wb-u20-ex5.mp3","Ex. 5","0:35"],["wb-u20-ex8.mp3","Ex. 8","0:27"]]}],"wbIntro":["wb-intro.mp3","Intro","0:06"]};
+    var EMAR_G5 = {"lessons":[{"n":1,"sb":[["sb-u01-emar.mp3","Emar","0:07"],["sb-u01-ex1.mp3","Ex. 1","0:43"],["sb-u01-ex2.mp3","Ex. 2","0:51"],["sb-u01-pro.mp3","Pronunciation","0:23"]],"wb":[["wb-u01-ex3.mp3","Ex. 3","0:45"]]},{"n":2,"sb":[["sb-u02-ex1.mp3","Ex. 1","1:05"],["sb-u02-ex2.mp3","Ex. 2","1:04"],["sb-u02-pro.mp3","Pronunciation","0:23"]],"wb":[["wb-u02-ex5.mp3","Ex. 5","0:43"]]},{"n":3,"sb":[["sb-u03-ex1.mp3","Ex. 1","1:13"],["sb-u03-ex2.mp3","Ex. 2","0:59"],["sb-u03-pro.mp3","Pronunciation","0:24"]],"wb":[["wb-u03-ex4.mp3","Ex. 4","0:39"]]},{"n":4,"sb":[["sb-u04-ex1.mp3","Ex. 1","0:33"],["sb-u04-ex2.mp3","Ex. 2","0:45"],["sb-u04-pro.mp3","Pronunciation","0:19"]],"wb":[["wb-u04-ex5.mp3","Ex. 5","0:43"],["wb-u04-ex6.mp3","Ex. 6","0:33"]]},{"n":5,"sb":[["sb-u05-ex1.mp3","Ex. 1","1:04"],["sb-u05-ex2.mp3","Ex. 2","0:27"],["sb-u05-pro.mp3","Pronunciation","0:26"]],"wb":[["wb-u05-ex3.mp3","Ex. 3","0:24"],["wb-u05-ex8.mp3","Ex. 8","0:45"]]},{"n":6,"sb":[["sb-u06-ex1.mp3","Ex. 1","1:00"],["sb-u06-ex1b.mp3","Ex. 1b","1:00"],["sb-u06-pro.mp3","Pronunciation","0:25"]],"wb":[["wb-u06-ex4.mp3","Ex. 4","0:41"],["wb-u06-ex6.mp3","Ex. 6","0:42"]]},{"n":7,"sb":[["sb-u07-ex1.mp3","Ex. 1","1:23"],["sb-u07-ex2.mp3","Ex. 2","0:34"],["sb-u07-pro.mp3","Pronunciation","0:25"]],"wb":[["wb-u07-ex4.mp3","Ex. 4","0:48"],["wb-u07-ex5.mp3","Ex. 5","0:31"]]},{"n":8,"sb":[["sb-u08-ex1a.mp3","Ex. 1a","0:56"],["sb-u08-ex1b.mp3","Ex. 1b","1:00"],["sb-u08-pro.mp3","Pronunciation","0:20"]],"wb":[["wb-u08-ex6.mp3","Ex. 6","0:33"]]},{"n":9,"sb":[["sb-u09-ex1.mp3","Ex. 1","0:49"],["sb-u09-ex2.mp3","Ex. 2","0:29"],["sb-u09-pro.mp3","Pronunciation","0:29"]],"wb":[["wb-u09-ex3.mp3","Ex. 3","1:39"],["wb-u09-ex4.mp3","Ex. 4","0:36"],["wb-u09-ex7.mp3","Ex. 7","0:34"]]},{"n":10,"sb":[["sb-u10-ex1.mp3","Ex. 1","0:51"],["sb-u10-ex2.mp3","Ex. 2","0:45"],["sb-u10-pro.mp3","Pronunciation","0:34"]],"wb":[["wb-u10-ex3.mp3","Ex. 3","0:58"]]},{"n":11,"sb":[["sb-u11-ex1.mp3","Ex. 1","0:38"],["sb-u11-ex2.mp3","Ex. 2","0:39"],["sb-u11-pro.mp3","Pronunciation","0:25"]],"wb":[["wb-u11-ex4.mp3","Ex. 4","0:40"],["wb-u11-ex5.mp3","Ex. 5","0:51"]]},{"n":12,"sb":[["sb-u12-ex1.mp3","Ex. 1","1:19"],["sb-u12-ex2.mp3","Ex. 2","1:07"],["sb-u12-pro.mp3","Pronunciation","0:18"]],"wb":[["wb-u12-ex5.mp3","Ex. 5","0:41"]]},{"n":13,"sb":[["sb-u13-ex1.mp3","Ex. 1","0:30"],["sb-u13-ex2.mp3","Ex. 2","0:38"],["sb-u13-pro.mp3","Pronunciation","0:17"]],"wb":[["wb-u13-ex4.mp3","Ex. 4","0:41"],["wb-u13-ex6.mp3","Ex. 6","0:25"]]},{"n":14,"sb":[["sb-u14-ex1.mp3","Ex. 1","0:55"],["sb-u14-ex2.mp3","Ex. 2","0:55"],["sb-u14-pro.mp3","Pronunciation","0:20"]],"wb":[["wb-u14-ex3.mp3","Ex. 3","0:41"]]},{"n":15,"sb":[["sb-u15-ex1.mp3","Ex. 1","0:45"],["sb-u15-ex2.mp3","Ex. 2","0:45"],["sb-u15-pro.mp3","Pronunciation","0:33"]],"wb":[["wb-u15-ex3.mp3","Ex. 3","1:03"]]},{"n":16,"sb":[["sb-u16-ex1.mp3","Ex. 1","0:39"],["sb-u16-ex2.mp3","Ex. 2","0:24"],["sb-u16-pro.mp3","Pronunciation","0:24"]],"wb":[["wb-u16-ex4.mp3","Ex. 4","0:58"],["wb-u16-ex6.mp3","Ex. 6","0:37"]]},{"n":17,"sb":[["sb-u17-ex1.mp3","Ex. 1","0:48"],["sb-u17-ex2.mp3","Ex. 2","0:51"],["sb-u17-pro.mp3","Pronunciation","0:18"]],"wb":[["wb-u17-ex4.mp3","Ex. 4","0:47"]]},{"n":18,"sb":[["sb-u18-ex1.mp3","Ex. 1","1:08"],["sb-u18-ex2.mp3","Ex. 2","0:55"],["sb-u18-pro.mp3","Pronunciation","0:15"]],"wb":[["wb-u18-ex5.mp3","Ex. 5","0:35"],["wb-u18-ex6.mp3","Ex. 6","0:36"]]},{"n":19,"sb":[["sb-u19-ex1.mp3","Ex. 1","1:24"],["sb-u19-ex2.mp3","Ex. 2","0:29"],["sb-u19-pro.mp3","Pronunciation","0:26"]],"wb":[["wb-u19-ex3.mp3","Ex. 3","0:53"],["wb-u19-ex4.mp3","Ex. 4","0:53"],["wb-u19-ex9.mp3","Ex. 9","0:37"]]},{"n":20,"sb":[["sb-u20-ex1.mp3","Ex. 1","0:45"],["sb-u20-ex1b.mp3","Ex. 1b","0:48"],["sb-u20-pro.mp3","Pronunciation","0:26"]],"wb":[["wb-u20-ex3.mp3","Ex. 3","0:40"],["wb-u20-ex4.mp3","Ex. 4","0:44"]]}],"wbIntro":["wb-intro.mp3","Intro","0:07"]};
+    var EMAR_G6 = {"lessons":[{"n":1,"sb":[["sb-u01-emar.mp3","Emar","0:07"],["sb-u01-ex1.mp3","Ex. 1","1:27"],["sb-u01-ex2.mp3","Ex. 2","1:32"],["sb-u01-pro.mp3","Pronunciation","0:17"]],"wb":[["wb-u01-ex3.mp3","Ex. 3","0:24"],["wb-u01-ex5.mp3","Ex. 5","0:38"]]},{"n":2,"sb":[["sb-u02-ex1.mp3","Ex. 1","1:18"],["sb-u02-ex2.mp3","Ex. 2","1:19"],["sb-u02-pro.mp3","Pronunciation","0:32"]],"wb":[["wb-u02-ex3.mp3","Ex. 3","0:25"],["wb-u02-ex4.mp3","Ex. 4","0:39"]]},{"n":3,"sb":[["sb-u03-ex1.mp3","Ex. 1","1:04"],["sb-u03-ex2.mp3","Ex. 2","1:04"],["sb-u03-pro.mp3","Pronunciation","0:29"]],"wb":[["wb-u03-ex3.mp3","Ex. 3","0:42"],["wb-u03-ex6.mp3","Ex. 6","0:34"]]},{"n":4,"sb":[["sb-u04-ex1.mp3","Ex. 1","0:35"],["sb-u04-ex2.mp3","Ex. 2","0:42"],["sb-u04-pro.mp3","Pronunciation","0:25"]],"wb":[["wb-u04-ex3.mp3","Ex. 3","0:38"],["wb-u04-ex5.mp3","Ex. 5","0:58"]]},{"n":5,"sb":[["sb-u05-ex1.mp3","Ex. 1","1:04"],["sb-u05-ex2.mp3","Ex. 2","0:43"],["sb-u05-pro.mp3","Pronunciation","0:53"]],"wb":[["wb-u05-ex3.mp3","Ex. 3","0:54"],["wb-u05-ex6.mp3","Ex. 6","0:26"]]},{"n":6,"sb":[["sb-u06-ex1.mp3","Ex. 1","1:04"],["sb-u06-ex2.mp3","Ex. 2","0:40"],["sb-u06-pro.mp3","Pronunciation","0:30"]],"wb":[["wb-u06-ex3.mp3","Ex. 3","0:36"],["wb-u06-ex4.mp3","Ex. 4","1:02"]]},{"n":7,"sb":[["sb-u07-ex1.mp3","Ex. 1","1:04"],["sb-u07-ex2.mp3","Ex. 2","1:03"],["sb-u07-pro.mp3","Pronunciation","0:21"]],"wb":[["wb-u07-ex3.mp3","Ex. 3","0:28"],["wb-u07-ex5.mp3","Ex. 5","0:57"]]},{"n":8,"sb":[["sb-u08-ex1.mp3","Ex. 1","0:54"],["sb-u08-ex2.mp3","Ex. 2","0:54"],["sb-u08-pro.mp3","Pronunciation","0:26"]],"wb":[["wb-u08-ex3.mp3","Ex. 3","0:30"],["wb-u08-ex4.mp3","Ex. 4","0:59"]]},{"n":9,"sb":[["sb-u09-ex1.mp3","Ex. 1","0:48"],["sb-u09-ex2.mp3","Ex. 2","0:48"],["sb-u09-pro.mp3","Pronunciation","0:25"]],"wb":[["wb-u09-ex3.mp3","Ex. 3","0:38"],["wb-u09-ex5.mp3","Ex. 5","0:48"],["wb-u09-ex6.mp3","Ex. 6","0:49"]]},{"n":10,"sb":[["sb-u10-ex1.mp3","Ex. 1","0:49"],["sb-u10-ex2.mp3","Ex. 2","0:45"],["sb-u10-pro.mp3","Pronunciation","0:33"]],"wb":[["wb-u10-ex2.mp3","Ex. 2","0:34"],["wb-u10-ex5.mp3","Ex. 5","0:53"]]},{"n":11,"sb":[["sb-u11-ex1.mp3","Ex. 1","1:43"],["sb-u11-ex2.mp3","Ex. 2","1:44"],["sb-u11-pro.mp3","Pronunciation","0:22"]],"wb":[["wb-u11-ex3.mp3","Ex. 3","0:36"],["wb-u11-ex4.mp3","Ex. 4","1:10"]]},{"n":12,"sb":[["sb-u12-ex1a.mp3","Ex. 1a","1:12"],["sb-u12-ex1b.mp3","Ex. 1b","1:14"],["sb-u12-pro.mp3","Pronunciation","0:43"]],"wb":[["wb-u12-ex3.mp3","Ex. 3","0:29"],["wb-u12-ex4.mp3","Ex. 4","0:55"]]},{"n":13,"sb":[["sb-u13-ex1.mp3","Ex. 1","1:14"],["sb-u13-pro.mp3","Pronunciation","0:19"]],"wb":[["wb-u13-ex3.mp3","Ex. 3","0:25"],["wb-u13-ex4.mp3","Ex. 4","1:39"]]},{"n":14,"sb":[["sb-u14-ex1.mp3","Ex. 1","0:48"],["sb-u14-ex2.mp3","Ex. 2","0:40"],["sb-u14-pro.mp3","Pronunciation","0:28"]],"wb":[["wb-u14-ex4.mp3","Ex. 4","0:34"],["wb-u14-ex5.mp3","Ex. 5","1:16"],["wb-u14-ex5b.mp3","Ex. 5b","1:16"]]},{"n":15,"sb":[["sb-u15-ex1.mp3","Ex. 1","1:21"],["sb-u15-ex1b.mp3","Ex. 1b","1:22"],["sb-u15-pro.mp3","Pronunciation","0:44"]],"wb":[["wb-u15-ex3.mp3","Ex. 3","0:35"],["wb-u15-ex5.mp3","Ex. 5","1:00"]]},{"n":16,"sb":[["sb-u16-ex1.mp3","Ex. 1","0:44"],["sb-u16-ex2.mp3","Ex. 2","1:09"],["sb-u16-pro.mp3","Pronunciation","0:22"]],"wb":[["wb-u16-ex3.mp3","Ex. 3","0:28"],["wb-u16-ex6.mp3","Ex. 6","1:02"]]},{"n":17,"sb":[["sb-u17-ex1.mp3","Ex. 1","1:12"],["sb-u17-ex2.mp3","Ex. 2","1:03"],["sb-u17-pro.mp3","Pronunciation","0:30"]],"wb":[["wb-u17-ex4.mp3","Ex. 4","0:28"],["wb-u17-ex6.mp3","Ex. 6","0:41"]]},{"n":18,"sb":[["sb-u18-ex1.mp3","Ex. 1","1:11"],["sb-u18-ex1b.mp3","Ex. 1b","1:11"],["sb-u18-pro.mp3","Pronunciation","0:39"]],"wb":[["wb-u18-ex3.mp3","Ex. 3","0:42"],["wb-u18-ex5a.mp3","Ex. 5a","0:51"]]},{"n":19,"sb":[["sb-u19-ex1.mp3","Ex. 1","1:43"],["sb-u19-ex2.mp3","Ex. 2","1:42"],["sb-u19-pro.mp3","Pronunciation","0:34"]],"wb":[["wb-u19-ex3.mp3","Ex. 3","0:33"],["wb-u19-ex4.mp3","Ex. 4","0:56"]]},{"n":20,"sb":[["sb-u20-ex1.mp3","Ex. 1","0:39"],["sb-u20-ex2.mp3","Ex. 2","0:42"],["sb-u20-pro.mp3","Pronunciation","0:33"]],"wb":[["wb-u20-ex4.mp3","Ex. 4","0:31"],["wb-u20-ex6.mp3","Ex. 6","0:50"]]}],"wbIntro":["wb-intro.mp3","Intro","0:07"]};
     var AUDIO_BASE = "audio/emar/g1/";
+    var CUR_GRADE = 1;
+    var GRADE_NAMES = {1: "الصف الأول", 2: "الصف الثاني", 3: "الصف الثالث", 4: "الصف الرابع", 5: "الصف الخامس", 6: "الصف السادس"};
+    var EMAR_GRADES = {1: EMAR_G1, 2: EMAR_G2, 3: EMAR_G3, 4: EMAR_G4, 5: EMAR_G5, 6: EMAR_G6};
+    function lastKey() { return CUR_GRADE === 1 ? "idk_last_lesson" : "idk_last_lesson_g" + CUR_GRADE; }
     var player = document.getElementById("player");
     var curRow = null;
 
@@ -630,15 +659,15 @@
       card.classList.add("open");
       var key = card.getAttribute("data-lesson");
       if (key) {
-        try { localStorage.setItem("idk_last_lesson", key); } catch (e) {}
-        if (sync && /^\d+$/.test(key)) history.replaceState(null, "", "#/emar-g1/" + key);
+        try { localStorage.setItem(lastKey(), key); } catch (e) {}
+        if (sync && /^\d+$/.test(key)) history.replaceState(null, "", "#/emar-g" + CUR_GRADE + "/" + key);
       }
     }
     function toggleCard(card) {
       var was = card.classList.contains("open");
       document.querySelectorAll("#lessonList .acard.open").forEach(function (c) { c.classList.remove("open"); });
       if (!was) openCardEl(card, true);
-      else history.replaceState(null, "", "#/emar-g1");
+      else history.replaceState(null, "", "#/emar-g" + CUR_GRADE);
     }
     function lessonCard(num, title, sub, groups, key) {
       var total = 0;
@@ -664,24 +693,35 @@
       card.appendChild(head); card.appendChild(body);
       return card;
     }
-    function renderLessons() {
+    function renderLessons(grade) {
+      var DATA = EMAR_GRADES[grade];
       var list = document.getElementById("lessonList");
-      if (!EMAR_G1 || list.childNodes.length) return;
-      EMAR_G1.lessons.forEach(function (L) {
+      if (!DATA) return;
+      CUR_GRADE = grade;
+      AUDIO_BASE = "audio/emar/g" + grade + "/";
+      list.innerHTML = "";
+      DATA.lessons.forEach(function (L) {
         var wb = L.wb.slice();
-        if (L.n === 1 && EMAR_G1.wbIntro) wb.unshift(EMAR_G1.wbIntro);
+        if (L.n === 1 && DATA.wbIntro) wb.unshift(DATA.wbIntro);
         list.appendChild(lessonCard(L.n, "الدرس " + arNum(L.n), "Unit " + L.n, [
           bookGroup("كتاب الطالب", L.sb),
           bookGroup("كتاب الأنشطة", wb)
         ], String(L.n)));
       });
-      var phGroups = EMAR_G1.phonics.map(function (p) {
-        return bookGroup("الركن " + arNum(p.k), p.tracks);
-      });
-      list.appendChild(lessonCard(EMAR_G1.lessons.length + 1, "أركان الفونكس", "Phonics Corners", phGroups, "phonics"));
-      list.appendChild(lessonCard(EMAR_G1.lessons.length + 2, "القصص", "Stories", [
-        bookGroup("كتاب الطالب", EMAR_G1.stories)
-      ], "stories"));
+      var extra = DATA.lessons.length;
+      if (DATA.phonics && DATA.phonics.length) {
+        extra += 1;
+        var phGroups = DATA.phonics.map(function (p) {
+          return bookGroup("الركن " + arNum(p.k), p.tracks);
+        });
+        list.appendChild(lessonCard(extra, "أركان الفونكس", "Phonics Corners", phGroups, "phonics"));
+      }
+      if (DATA.stories && DATA.stories.length) {
+        extra += 1;
+        list.appendChild(lessonCard(extra, "القصص", "Stories", [
+          bookGroup("كتاب الطالب", DATA.stories)
+        ], "stories"));
+      }
       spinDials(list);
     }
 
@@ -877,14 +917,15 @@
       audioView.hidden = false;
       window.scrollTo(0, 0);
     }
-    function openG1(deep) {
-      renderLessons();
+    function openGrade(g, deep) {
+      renderLessons(g);
+      document.getElementById("gradeTitle").textContent = GRADE_NAMES[g];
       hideAllViews();
       g1View.hidden = false;
       window.scrollTo(0, 0);
       var strip = document.getElementById("contStrip");
       var last = null;
-      try { last = localStorage.getItem("idk_last_lesson"); } catch (e) {}
+      try { last = localStorage.getItem(lastKey()); } catch (e) {}
       if (deep) {
         strip.hidden = true;
         var card = document.querySelector('#lessonList .acard[data-lesson="' + deep + '"]');
@@ -904,7 +945,7 @@
     }
     document.getElementById("contBtn").addEventListener("click", function () {
       var last = null;
-      try { last = localStorage.getItem("idk_last_lesson"); } catch (e) {}
+      try { last = localStorage.getItem(lastKey()); } catch (e) {}
       if (!last) return;
       var card = document.querySelector('#lessonList .acard[data-lesson="' + last + '"]');
       if (!card) return;
@@ -914,12 +955,13 @@
     });
     function route() {
       stopPlayer();
-      var dm = location.hash.match(/^#\/emar-g1\/(\d{1,2})$/);
-      if (dm) { openG1(dm[1]); return; }
+      var dm = location.hash.match(/^#\/emar-g([1-6])\/(\d{1,2})$/);
+      if (dm) { openGrade(+dm[1], dm[2]); return; }
+      var gm = location.hash.match(/^#\/emar-g([1-6])$/);
+      if (gm) { openGrade(+gm[1]); return; }
       var m = location.hash.match(/^#\/([\w-]+)$/);
       if (m && SHELVES[m[1]]) openShelf(m[1]);
       else if (m && m[1] === "audio") openAudio();
-      else if (m && m[1] === "emar-g1") openG1();
       else showMain();
     }
     window.addEventListener("hashchange", route);
@@ -940,6 +982,11 @@
     });
     document.getElementById("grade1Card").addEventListener("click", function () {
       location.hash = "#/emar-g1";
+    });
+    document.querySelectorAll("[data-grade]").forEach(function (card) {
+      card.addEventListener("click", function () {
+        location.hash = "#/emar-g" + card.getAttribute("data-grade");
+      });
     });
     route();
   </script>
