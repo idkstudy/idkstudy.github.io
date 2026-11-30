@@ -339,5 +339,73 @@ document.getElementById('sheetBtn').addEventListener('click',function(){
   if(s.classList.contains('open')){ s.scrollIntoView({behavior:'smooth',block:'start'}); }
 });
 </script>
+<style>
+.sc-toggle{display:flex;align-items:center;gap:8px;margin:2px 4px 10px;padding:9px 14px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(255,255,255,.04);color:#d8c9b8;font-family:inherit;font-size:14px;cursor:pointer;width:100%;text-align:right}
+.sc-toggle .sc-arrow{margin-inline-start:auto;color:#f07d1e;font-size:13px;transition:transform .2s}
+.sc-toggle.open .sc-arrow{transform:rotate(180deg)}
+.sc-list{display:none;margin:0 4px 12px;border-inline-start:2px solid rgba(240,125,30,.35);padding-inline-start:10px}
+.sc-list.open{display:block}
+.sc-row{display:flex;align-items:center;gap:10px;padding:7px 2px;border-bottom:1px dashed rgba(255,255,255,.08)}
+.sc-row:last-child{border-bottom:none}
+.sc-btn{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:none;background:#f07d1e;color:#fff;font-size:12px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.sc-txt{flex:1;min-width:0}
+.sc-en{direction:ltr;text-align:left;font-size:14.5px;line-height:1.45;color:#f3e9dc}
+.sc-ar{font-size:12.5px;line-height:1.5;color:#cbb79f}
+.sc-dur{flex:0 0 auto;font-size:11.5px;color:#cbb79f}
+</style>
+<script>
+(function(){
+  var clipAudio=new Audio(); clipAudio.preload='none';
+  var lastData=null, currentBtn=null;
+  function arNum(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});}
+  function setIcon(btn,playing){btn.textContent=playing?'⏸':'▶';}
+  clipAudio.addEventListener('ended',function(){if(currentBtn)setIcon(currentBtn,false);currentBtn=null;});
+  clipAudio.addEventListener('pause',function(){if(currentBtn)setIcon(currentBtn,false);});
+  clipAudio.addEventListener('play',function(){if(currentBtn)setIcon(currentBtn,true);});
+  document.addEventListener('play',function(e){if(e.target!==clipAudio){clipAudio.pause();}},true);
+  function playClip(url,btn){
+    if(currentBtn===btn&&!clipAudio.paused){clipAudio.pause();return;}
+    if(currentBtn&&currentBtn!==btn)setIcon(currentBtn,false);
+    document.querySelectorAll('.track audio').forEach(function(a){a.pause();});
+    if(clipAudio.getAttribute('src')!==url){clipAudio.src=url;}
+    currentBtn=btn; clipAudio.play().catch(function(){});
+  }
+  function nestClips(){
+    if(!lastData||!lastData.groups)return;
+    var boxes=document.querySelectorAll('.groupbox');
+    lastData.groups.forEach(function(g,gi){
+      var box=boxes[gi]; if(!box)return;
+      var cards=Array.prototype.slice.call(box.querySelectorAll('.track'));
+      var mains={};
+      (g.tracks||[]).forEach(function(tr,ti){ if(!/-s\d+$/.test(tr.id)) mains[tr.id]={tr:tr,card:cards[ti]}; });
+      (g.tracks||[]).forEach(function(tr,ti){
+        var m=tr.id.match(/^(.+)-s\d+$/); if(!m)return;
+        var parent=mains[m[1]]; if(!parent||!cards[ti])return;
+        cards[ti].remove();
+        if(!parent.list){
+          var isPron=/PRONUNCIATION/.test(parent.tr.label||'');
+          var clips=g.tracks.filter(function(x){return x.id.indexOf(parent.tr.id+'-s')===0;});
+          var toggle=document.createElement('button'); toggle.className='sc-toggle';
+          toggle.innerHTML='<span>'+(isPron?'الكلمات مجزّأة':'الجمل مجزّأة')+' ('+arNum(clips.length)+')</span><span class="sc-arrow">▾</span>';
+          var list=document.createElement('div'); list.className='sc-list';
+          parent.card.insertAdjacentElement('afterend',list);
+          parent.card.insertAdjacentElement('afterend',toggle);
+          toggle.addEventListener('click',function(){list.classList.toggle('open');toggle.classList.toggle('open');});
+          parent.list=list;
+        }
+        var seg=(tr.segments&&tr.segments[0])||{en:tr.title_en||'',ar:tr.title_ar||''};
+        var row=document.createElement('div'); row.className='sc-row';
+        row.innerHTML='<button class="sc-btn" aria-label="تشغيل الجملة">▶</button><div class="sc-txt"><div class="sc-en">'+seg.en+'</div><div class="sc-ar">'+seg.ar+'</div></div><div class="sc-dur" dir="ltr">'+(tr.duration||'')+'</div>';
+        row.querySelector('.sc-btn').addEventListener('click',function(){playClip(tr.audio,this);});
+        parent.list.appendChild(row);
+      });
+    });
+  }
+  var origRender=render;
+  render=function(d){ lastData=d; if(currentBtn){setIcon(currentBtn,false);currentBtn=null;} clipAudio.pause(); origRender(d); nestClips(); };
+  try{ lastData=JSON.parse(document.getElementById('fallback').textContent); }catch(e){}
+  nestClips();
+})();
+</script>
 </body>
 </html>
