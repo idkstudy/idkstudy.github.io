@@ -58,7 +58,7 @@ audio{width:100%;height:44px;margin-bottom:8px}
 .ar{direction:rtl;text-align:right;font-size:15.5px;line-height:1.7;color:var(--cream70);margin-top:3px}
 .foot{text-align:center;color:var(--cream45);font-size:12.5px;margin-top:26px;letter-spacing:.12em}
 .err{text-align:center;color:var(--cream70);padding:30px 0}
-/* ===== خط زمن الدرس — 40 دقيقة ===== */
+/* ===== خط زمن الدرس — 45 دقيقة ===== */
 .lesson{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px;margin-bottom:18px}
 .lrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .lstage{font-size:25px;font-weight:900;line-height:1.2}
@@ -111,7 +111,7 @@ audio{width:100%;height:44px;margin-bottom:8px}
   <div class="sub" id="psub"></div>
   <div class="rule"></div>
   <div class="lesson" id="lessonCard">
-    <div class="tlabel" style="color:var(--orange);font-size:10.5px;letter-spacing:.28em;font-weight:700">LESSON TIMELINE · 40 MIN</div>
+    <div class="tlabel" style="color:var(--orange);font-size:10.5px;letter-spacing:.28em;font-weight:700">LESSON TIMELINE · 45 MIN</div>
     <div class="lrow" style="margin-top:8px">
       <div class="lstage" id="lStage">الدرس لم يبدأ<small>اضغط «ابدأ الدرس» عند دخولك الصف</small></div>
       <div class="ltime" id="lTime"></div>
@@ -132,71 +132,96 @@ audio{width:100%;height:44px;margin-bottom:8px}
     </div>
   </div>
   <button class="sheetbtn" onclick="var s=document.getElementById('sumSheet');s.style.display=(s.style.display==='block')?'none':'block'">📋 ملخص الدرس</button>
-<div class="sheet" id="sumSheet" style="background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px;margin-bottom:18px;line-height:1.9;font-size:15.5px;color:var(--cream)">
-<p style="font-weight:900;color:var(--orange2);font-size:17px;margin:0 0 10px">ملخص الدرس — الأكل اللذيذ (صف سادس، الوحدة 11، الدرس 1)</p>
-<p style="margin:0 0 12px"><b style="color:var(--orange2)">التهيئة (4 دقائق):</b> سلام وتعارف، وسؤال «شو أكلت مبارح؟» — بيجاوب الأستاذ أول واحد وبيسأل 3 تلاميذ. بعدين بيعلن: «درسنا اليوم لعبة، وكل واحد لازم يكون معه بطاقة»، وبيوزع البطاقات المطوية وبيكتب كل تلميذ اسمه عليها. تشكيل الفرق: «مين معه حرف A؟» بيرفعوا بطاقاتهم — «أنتو مجموعة A» وبيكتب الحرف بزاوية السبورة عمودًا للنقاط، وكذا لحد F. وبيعلن الجائزة: «الفريق اللي بيفوز باللعبة بياخد شهادات كلهن» وبيفرجيهم الشهادات.</p>
-<p style="margin:0 0 12px"><b style="color:var(--orange2)">النشاط الأول — الإصغاء (15 دقيقة):</b> تعليم الصفات الست بطاقة صورة ورا بطاقة: بيرفع البطاقة، بيقول الصفة بتعبير وجه وحركة، التلاميذ بيكرروا وبيعملوا التعبير، وبيلزق البطاقة عاللوح. التمرين الأول: بس صور الأكلات طالعة — بيسمعوا اختبار التذوق وبرقموا الأكلات بالترتيب. التمرين الثاني (التوصيل): بيطلع القسم الثاني — بطاقات الصفات — وبيطابقوا على المقاعد، والتصحيح عاللوح: تلميذ بيطلع وبيوصل بخط بين صورة الأكلة وبطاقة صفتها. التقويم المرحلي: تمرين 1b من كتاب الأنشطة.</p>
-<p style="margin:0 0 12px"><b style="color:var(--orange2)">النشاط الثاني — لعب الأدوار (9 دقائق):</b> الحوار مكتوب عاللوح: Do you like the...? — Yes. / No. — How does it taste? — It's... وكل فراغ إلو قائمته العمودية جواته: فراغات الأكلات فيها الأكلات، وفراغات الصفة فيها الصفات (صفات الطعم السبعة + tasty وbland وdisgusting). الكلمة اللي إلها بطاقة صورة بتنحط صورتها بالقائمة، واللي ما إلها بتنكتب. الكلمة الصعبة بتنشرح بمرادف أو بلغة جسد. الأزواج بيتدربوا وبيأدوا على المقاعد، وزوجان بيقدموا قدام الصف. التقويم المرحلي: تمرين 1a من كتاب الأنشطة + كل زوج يستعمل صفتين.</p>
-<p style="margin:0 0 12px"><b style="color:var(--orange2)">النشاط الثالث — اللفظ (9 دقائق):</b> الكلمات الأربع (sing – song – wrong – hang) عاللوح، بيسمعوا المقطع وبيكرروا مبالغين بالصوت الأخير. بيصيدوا أزواجًا الكلمات المنتهية بـng من نص ناتالي بكتاب الأنشطة وبيخطوا تحتها. لعبة التمييز: اللي بينتهي بالصوت بيشاوروا عليه، واللي لا بيهزوا راسهم. التقويم المرحلي: بيكتبوا الكلمات الثلاث المنتهية بالصوت من النص (amazing – looking – pudding) وبيقرأوها بصوت عالٍ.</p>
-<p style="margin:0 0 12px"><b style="color:var(--orange2)">قاعدة الدرس كله:</b> كل إجابة صحيحة = نقطة لفريق التلميذ، بتنكتب تحت حرفه عالسبورة.</p>
-<p style="margin:0 0 12px"><b style="color:var(--orange2)">التقويم النهائي (5 دقائق):</b> «افتحوا بطاقاتكم وحلّوها — معكم دقيقتين»، كل تلميذ بيحل سؤالي بطاقته لحاله. بيجمع البطاقات، وبيجمع نقاط الفرق، وبيعلن الفريق الفائز.</p>
-<p style="margin:0 0 12px"><b style="color:var(--orange2)">الإغلاق (3 دقائق):</b> تلخيص من الأستاذ لحاله: «تعلمنا اليوم عن الأكل، وتعلمنا صفات» وبيعدّهم عالسريع من الصور، و«تعلمنا صوت الـng». وبعد الإغلاق: تكريم الفريق الفائز — شهادة لكل واحد فيه والصف بيصفق.</p>
-<p style="font-weight:900;color:var(--orange2);font-size:17px;margin:0 0 10px">تقسيم الوقت (الحصة الثانية، من 8:45 إلى 9:30 صباحًا)</p>
-<p style="margin:0">8:45 – 8:49 التهيئة: سلام وتعارف، أكل البارحة، إعلان اللعبة وتوزيع البطاقات وتشكيل الفرق وإعلان الجائزة.<br>8:49 – 9:04 النشاط الأول: الإصغاء.<br>9:04 – 9:13 النشاط الثاني: لعب الأدوار.<br>9:13 – 9:22 النشاط الثالث: اللفظ.<br>9:22 – 9:27 التقويم النهائي: فتح البطاقات والحل (دقيقتين)، جمع البطاقات وإعلان الفائز.<br>9:27 – 9:30 الإغلاق: التلخيص السريع، ثم تكريم الفريق الفائز بالشهادات.</p>
-</div>
+  <div class="sheet" id="sumSheet">
+    <div class="stage">
+      <div class="shead"><div class="sname">Warm-up<small>التهيئة</small></div><div class="min">4 د</div></div>
+      <p class="do">أدخل وأحيّي الطلاب وأعرّف بنفسي، وأسألهم عن أكل البارحة — <b>أجاوب أنا أولًا</b> ثم آخذ أجوبة 3 طلاب. ثم أعلن أن الدرس <b>لعبة</b> وأوزّع <b>البطاقات المطوية</b>: كل طالب يكتب اسمه في صندوق الاسم على بطاقته. أشكّل الفرق الستة: أصحاب كل حرف يرفعون بطاقاتهم وأسمّي فريقهم، وأكتب الحروف A–F على زوايا اللوح <b>أعمدةً للنقاط</b>. وأختم بإعلان الجائزة وإظهار الشهادات.</p>
+      <div class="cmds"><span class="cmd">Good morning, boys.</span><span class="cmd">I'm Omar, your English teacher today.</span><span class="cmd">What did you eat yesterday?</span><span class="cmd">Yesterday I ate bread and cheese.</span><span class="cmd">Our lesson today is about tasty food.</span><span class="cmd">Our lesson today is a game, and everyone must have a card.</span><span class="cmd">Who has got the letter A? Raise your cards.</span><span class="cmd">You are Group A.</span><span class="cmd">The team that wins the game will all get certificates.</span></div>
+    </div>
+    <div class="stage">
+      <div class="shead"><div class="sname">Activity 1 · The Taste Test<small>النشاط الأول — الإصغاء · كتاب الطالب ص56 ت1+ت2</small></div><div class="min">15 د</div></div>
+      <p class="do">أقدّم الصفات الست <b>بطاقةَ صورةٍ ورا بطاقة</b>: أرفع البطاقة وأقول الصفة بتعبير وجه وحركة، فيكرّر الصفّ ويقلّد التعبير، ثم ألزق البطاقة على اللوح. <b>التمرين 1:</b> صور الأكلات فقط ظاهرة — أحدّد مهمّة السماع قبل التشغيل (اسمع ورقّم الأكلات بالترتيب)، أشغّل المقطع مرتين ويرقّمون، ثم تصحيح جماعي. <b>التمرين 2 (التوصيل):</b> أُخرج القسم الثاني — بطاقات الصفات — وأشغّل المقطع ثانية؛ الأزواج يطابقون بطاقات الأكلات والصفات على المقاعد، والتصحيح على اللوح: طالب يطلع <b>ويصل بخط</b> بين صورة الأكلة وبطاقة صفتها. <b>قاعدة الدرس كله:</b> كل إجابة صحيحة = نقطة لفريق صاحبها، تُكتب تحت حرفه على اللوح.</p>
+      <div class="cmds"><span class="cmd">juicy</span><span class="cmd">sour</span><span class="cmd">spicy</span><span class="cmd">bitter</span><span class="cmd">sweet</span><span class="cmd">fresh</span><span class="cmd">Listen and number the foods in the order Ali tastes them.</span></div>
+      <div class="ans"><b>إجابات ت1 (الترتيب):</b><br>1 — pineapple<br>2 — lemon juice<br>3 — curry<br>4 — coffee<br>5 — cake<br>6 — bread</div>
+      <div class="ans"><b>إجابات ت2 (التوصيل):</b><br>juicy → pineapple<br>sour → lemon juice<br>spicy → curry<br>bitter → coffee<br>sweet → cake<br>fresh → bread</div>
+      <div class="ans"><b>التكويني:</b> كتاب الأنشطة ص49–50 ت1b — اختر a أو b أو c عن نص ناتالي. فراديًا، ثم تأكّد أزواجًا، ثم تصحيح جماعي. (تبديل الكتاب: أكتب رقم الصفحة على اللوح، أريهم الصفحة، وأمرّ على الجميع لأتأكّد أنهم فتحوا.)</div>
+      <div class="ans"><b>حل التكويني:</b><br>1 — b (Tartous)<br>2 — a (mango)<br>3 — b (full of sugar)<br>4 — c (happy)</div>
+    </div>
+    <div class="stage">
+      <div class="shead"><div class="sname">Activity 2 · Role Play<small>النشاط الثاني — لعب الأدوار · كتاب الطالب ص57 ت3</small></div><div class="min">9 د</div></div>
+      <p class="do">أكتب الحوار على اللوح إطارًا: كل كلمة تتغيّر مكانها <b>فراغ</b>، وداخل كل فراغ <b>قائمته العمودية</b> — فراغات الأكلات فيها الأكلات، وفراغات الصفة فيها الصفات (صفات الطعم السبعة + tasty وbland وdisgusting). الكلمة التي لها بطاقة صورة أضع <b>صورتها</b> في القائمة، والتي لا بطاقة لها أكتبها، والصعبة أشرحها <b>بمرادف أو بلغة جسد</b>. نقرأ الحوار جماعيًا مبدّلين من القوائم كل مرة. ثم الأزواج يتدربون على مقاعدهم <b>وكلهم يؤدّون</b> وأنا أمرّ وأسمع، وزوجان يقدّمان أمام الصف.</p>
+      <div class="cmds"><span class="cmd">Do you like the pizza?</span><span class="cmd">Yes.</span><span class="cmd">No.</span><span class="cmd">How does it taste?</span><span class="cmd">It's sweet!</span></div>
+      <div class="ans"><b>التكويني:</b> كتاب الأنشطة ص49–50 ت1a — وصّل المعاني. وكل زوج يستعمل <b>صفتين</b> من القائمة في حواره.</div>
+      <div class="ans"><b>حل التكويني:</b><br>Full of juice → juicy<br>taste like sugar → sweet<br>Collected recently → fresh<br>Not sweet → bitter<br>Having a lovely taste → delicious</div>
+    </div>
+    <div class="stage">
+      <div class="shead"><div class="sname">Activity 3 · Pronunciation<small>النشاط الثالث — اللفظ /ŋ/ · كتاب الطالب ص57</small></div><div class="min">9 د</div></div>
+      <p class="do">أكتب الكلمات الأربع على اللوح، أشغّل مقطع اللفظ فيسمعون ويكرّرون <b>مبالغين بالصوت الأخير</b>. ثم يصيدون أزواجًا في نصّ ناتالي (كتاب الأنشطة ص49) الكلماتَ المنتهية بـ<b>ng</b> ويخطّون تحتها. <b>لعبة التمييز:</b> أقول كلمة — إن انتهت بالصوت يشيرون إلى الكلمة على اللوح، وإن لم تنتهِ يهزّون رؤوسهم. وكلمة <b>strange-looking</b> أمثّلها بنفسي: أخبّئ رأسي داخل الجاكيت وأقول الجملة.</p>
+      <div class="cmds"><span class="cmd">sing</span><span class="cmd">song</span><span class="cmd">wrong</span><span class="cmd">hang</span><span class="cmd">Listen and repeat.</span><span class="cmd">Now I'm strange-looking.</span></div>
+      <div class="ans"><b>التكويني:</b> يكتبون الكلمات المنتهية بصوت /ŋ/ في نصّ ناتالي ويقرؤونها بصوت عالٍ — المسموح خطأ واحد فقط.</div>
+      <div class="ans"><b>حل التكويني:</b> ثلاث كلمات فقط:<br>amazing<br>looking (strange-looking)<br>pudding</div>
+    </div>
+    <div class="stage">
+      <div class="shead"><div class="sname">Final Assessment<small>التقويم النهائي — فردي · البطاقات المطوية</small></div><div class="min">5 د</div></div>
+      <p class="do"><b>الفاينل داخل البطاقات من أول الحصة:</b> أطلب فتح الطيّات — كل طالب يفتح بطاقته ويحلّ <b>السؤالين</b> داخلها فراديًا، ومعهم <b>دقيقتان</b> (مؤقّت الدقيقتين بالمشغّل). أجمع البطاقات — الأسماء مكتوبة على الغلاف — وأجمع نقاط الفرق على اللوح وأعلن <b>الفريق الفائز</b>.</p>
+      <div class="cmds"><span class="cmd">Open your cards and answer the two questions inside.</span><span class="cmd">You have two minutes.</span></div>
+      <div class="ans"><b>نماذج البطاقات وحلولها:</b><br>A — lemon juice → sour · sing<br>B — curry → spicy · pudding<br>C — cake → sweet · song<br>D — pineapple → juicy · looking<br>E — coffee → bitter · amazing<br>F — bread → fresh · hang</div>
+    </div>
+    <div class="stage">
+      <div class="shead"><div class="sname">Closure<small>الإغلاق — تلخيص مني فقط</small></div><div class="min">3 د</div></div>
+      <p class="do">ألخّص <b>بنفسي فقط</b>: «تعلّمنا اليوم عن الأكل، وتعلّمنا صفات» وأعدّ الصفات الستّ بسرعة <b>من الصور</b> المعلّقة على اللوح، وأختم بصوت /ŋ/. ثم <b>التكريم</b>: شهادة لكل عضو في الفريق الفائز، والصفّ كلّه يصفّق لهم.</p>
+      <div class="cmds"><span class="cmd">Today we learned about food.</span><span class="cmd">We learned adjectives: juicy, sour, spicy, bitter, sweet, fresh.</span><span class="cmd">And we learned the sound /ŋ/: sing, song, wrong, hang.</span></div>
+    </div>
+    <div class="stage">
+      <div class="shead"><div class="sname">Time Rule<small>قاعدة نقص الوقت</small></div><div class="min">ثابتة د</div></div>
+      <p class="do"><b>أختصر من النشاط الأخير (اللفظ) إن ضاق الوقت</b> — ولا أمسّ الفاينل أبدًا: <b>اللعبة والبطاقات أهم</b> (حسب الأستاذ طلال).</p>
+    </div>
+  </div>
   <button class="sheetbtn" id="sheetBtn">📋 ورقة الخطوات — ما سأفعله خطوة خطوة</button>
   <div class="sheet" id="sheet">
     <div class="stage">
-      <div class="shead"><div class="sname">Warm-up<small>التمهيد</small></div><div class="min">2 د</div></div>
-      <p class="do">أدخل وأحيّي الطلاب وأعرّف بنفسي، أعرض صورة اللافتة وأسأل عنها، ثم أعلّق بطاقة العنوان على اللوح.</p>
-      <div class="cmds"><span class="cmd">Hello! I am your English teacher for today.</span><span class="cmd">What is this?</span><span class="cmd">This is directions.</span><span class="cmd">Our lesson today is about directions.</span></div>
+      <div class="shead"><div class="sname">Warm-up<small>التهيئة</small></div><div class="min">4 د</div></div>
+      <p class="do">أدخل وأحيّي الطلاب وأعرّف بنفسي، وأسألهم عن أكل البارحة — <b>أجاوب أنا أولًا</b> ثم آخذ أجوبة 3 طلاب. ثم أعلن أن الدرس <b>لعبة</b> وأوزّع <b>البطاقات المطوية</b>: كل طالب يكتب اسمه في صندوق الاسم على بطاقته. أشكّل الفرق الستة: أصحاب كل حرف يرفعون بطاقاتهم وأسمّي فريقهم، وأكتب الحروف A–F على زوايا اللوح <b>أعمدةً للنقاط</b>. وأختم بإعلان الجائزة وإظهار الشهادات.</p>
+      <div class="cmds"><span class="cmd">Good morning, boys.</span><span class="cmd">I'm Omar, your English teacher today.</span><span class="cmd">What did you eat yesterday?</span><span class="cmd">Yesterday I ate bread and cheese.</span><span class="cmd">Our lesson today is about tasty food.</span><span class="cmd">Our lesson today is a game, and everyone must have a card.</span><span class="cmd">Who has got the letter A? Raise your cards.</span><span class="cmd">You are Group A.</span><span class="cmd">The team that wins the game will all get certificates.</span></div>
     </div>
-
     <div class="stage">
-      <div class="shead"><div class="sname">Activity 1 · Directions<small>النشاط الأول — الاتجاهات · كتاب الطالب ص30 ت1</small></div><div class="min">7 د</div></div>
-      <p class="do">أقدّم العبارات بالطلاب أنفسهم: طالب لكل عبارة من الثلاث الأولى — أقول العبارة فينفّذ الحركة وأعلّق بطاقتها فوقه، ثم أكرّر ويكرّر الصفّ ويقلّد من أشير إليه. <b>Go past:</b> طالبان — واحد يقف بالوسط معلَمًا وأسأل عن اسمه، والثاني يمرّ من أمامه. <b>Cross:</b> ثلاثة طلاب بجانب بعضهم — الأوسط يعبر من الأول إلى الثاني. كل طالب يطلع يسمع «Excellent!» والصف يصفّق له. ثم يفتحون الكتاب ويقرؤون التمرين، وأحدّد مهمّة السماع الأول قبل تشغيله (اسمع واعمل الحركة)، ومهمّة السماع الثاني قبل تشغيله (اسمع وعلّم)، ثم تصحيح جماعي.</p>
-      <div class="cmds"><span class="cmd">Turn left.</span><span class="cmd">Turn right.</span><span class="cmd">Go straight on.</span><span class="cmd">Go past…</span><span class="cmd">Cross.</span><span class="cmd">Excellent!</span><span class="cmd">Listen and do the movement.</span><span class="cmd">Listen and tick the sign you hear.</span></div>
-      <div class="ans"><b>الإجابات:</b><br>1 — turn left<br>2 — go past</div>
-      <div class="ans"><b>التكويني:</b> كتاب الأنشطة ص31 ت1 — انظر واقرأ ووصّل. (تبديل الكتاب: أكتب رقم الصفحة على اللوح، أريهم الصفحة، وأمرّ على الجميع لأتأكّد أنهم فتحوا.)</div>
-      <div class="ans"><b>حل التكويني:</b><br>turn right → سهم الانعطاف يمينًا<br>turn left → سهم الانعطاف يسارًا<br>cross → إشارة العبور (السهم مع الخطوط العرضية)<br>go straight on → السهم المستقيم للأعلى<br>go past → السهم المارّ بجانب النقطة</div>
+      <div class="shead"><div class="sname">Activity 1 · The Taste Test<small>النشاط الأول — الإصغاء · كتاب الطالب ص56 ت1+ت2</small></div><div class="min">15 د</div></div>
+      <p class="do">أقدّم الصفات الست <b>بطاقةَ صورةٍ ورا بطاقة</b>: أرفع البطاقة وأقول الصفة بتعبير وجه وحركة، فيكرّر الصفّ ويقلّد التعبير، ثم ألزق البطاقة على اللوح. <b>التمرين 1:</b> صور الأكلات فقط ظاهرة — أحدّد مهمّة السماع قبل التشغيل (اسمع ورقّم الأكلات بالترتيب)، أشغّل المقطع مرتين ويرقّمون، ثم تصحيح جماعي. <b>التمرين 2 (التوصيل):</b> أُخرج القسم الثاني — بطاقات الصفات — وأشغّل المقطع ثانية؛ الأزواج يطابقون بطاقات الأكلات والصفات على المقاعد، والتصحيح على اللوح: طالب يطلع <b>ويصل بخط</b> بين صورة الأكلة وبطاقة صفتها. <b>قاعدة الدرس كله:</b> كل إجابة صحيحة = نقطة لفريق صاحبها، تُكتب تحت حرفه على اللوح.</p>
+      <div class="cmds"><span class="cmd">juicy</span><span class="cmd">sour</span><span class="cmd">spicy</span><span class="cmd">bitter</span><span class="cmd">sweet</span><span class="cmd">fresh</span><span class="cmd">Listen and number the foods in the order Ali tastes them.</span></div>
+      <div class="ans"><b>إجابات ت1 (الترتيب):</b><br>1 — pineapple<br>2 — lemon juice<br>3 — curry<br>4 — coffee<br>5 — cake<br>6 — bread</div>
+      <div class="ans"><b>إجابات ت2 (التوصيل):</b><br>juicy → pineapple<br>sour → lemon juice<br>spicy → curry<br>bitter → coffee<br>sweet → cake<br>fresh → bread</div>
+      <div class="ans"><b>التكويني:</b> كتاب الأنشطة ص49–50 ت1b — اختر a أو b أو c عن نص ناتالي. فراديًا، ثم تأكّد أزواجًا، ثم تصحيح جماعي. (تبديل الكتاب: أكتب رقم الصفحة على اللوح، أريهم الصفحة، وأمرّ على الجميع لأتأكّد أنهم فتحوا.)</div>
+      <div class="ans"><b>حل التكويني:</b><br>1 — b (Tartous)<br>2 — a (mango)<br>3 — b (full of sugar)<br>4 — c (happy)</div>
     </div>
-
     <div class="stage">
-      <div class="shead"><div class="sname">Activity 2 · Point and Repeat<small>النشاط الثاني — أشر وكرّر · كتاب الطالب ص30 ت2</small></div><div class="min">7 د</div></div>
-      <p class="do"><b>TPR:</b> يسمعون نصّ التمرين الثاني وينظرون إلى الإشارات ويضعون إصبعهم على الإشارة التي تُقال. ثم كل عبارة لحالها من المشغّل: يفعلون حركتها وأنا أشير إليها على الصورة، ثم يكرّرونها. بعدها التكويني بتبديل الكتاب: أقول لهم افتحوا على الصفحة، أكتب رقمها (31) على اللوح، أريهم الصفحة، وأمرّ على الجميع لأتأكّد أنهم فتحوا — وكل تبديل كتاب هكذا. وبعد انقضاء الوقت أختار طلابًا برفع اليد ليقولوا الجواب الصحيح وأكتبه على اللوح.</p>
-      <div class="cmds"><span class="cmd">Listen, point and repeat.</span><span class="cmd">Go straight on.</span><span class="cmd">Turn left.</span><span class="cmd">Turn right.</span><span class="cmd">Go past.</span><span class="cmd">Cross.</span></div>
-      <div class="ans"><b>التكويني:</b> كتاب الأنشطة ص31 ت2a.</div>
-      <div class="ans"><b>حل التكويني:</b><br>1 — school → b<br>2 — park → c<br>3 — bank → a</div>
+      <div class="shead"><div class="sname">Activity 2 · Role Play<small>النشاط الثاني — لعب الأدوار · كتاب الطالب ص57 ت3</small></div><div class="min">9 د</div></div>
+      <p class="do">أكتب الحوار على اللوح إطارًا: كل كلمة تتغيّر مكانها <b>فراغ</b>، وداخل كل فراغ <b>قائمته العمودية</b> — فراغات الأكلات فيها الأكلات، وفراغات الصفة فيها الصفات (صفات الطعم السبعة + tasty وbland وdisgusting). الكلمة التي لها بطاقة صورة أضع <b>صورتها</b> في القائمة، والتي لا بطاقة لها أكتبها، والصعبة أشرحها <b>بمرادف أو بلغة جسد</b>. نقرأ الحوار جماعيًا مبدّلين من القوائم كل مرة. ثم الأزواج يتدربون على مقاعدهم <b>وكلهم يؤدّون</b> وأنا أمرّ وأسمع، وزوجان يقدّمان أمام الصف.</p>
+      <div class="cmds"><span class="cmd">Do you like the pizza?</span><span class="cmd">Yes.</span><span class="cmd">No.</span><span class="cmd">How does it taste?</span><span class="cmd">It's sweet!</span></div>
+      <div class="ans"><b>التكويني:</b> كتاب الأنشطة ص49–50 ت1a — وصّل المعاني. وكل زوج يستعمل <b>صفتين</b> من القائمة في حواره.</div>
+      <div class="ans"><b>حل التكويني:</b><br>Full of juice → juicy<br>taste like sugar → sweet<br>Collected recently → fresh<br>Not sweet → bitter<br>Having a lovely taste → delicious</div>
     </div>
-
     <div class="stage">
-      <div class="shead"><div class="sname">Activity 3 · The Town Map<small>النشاط الثالث — خريطة البلدة · كتاب الطالب ص30 ت3</small></div><div class="min">7 د</div></div>
-      <p class="do"><b>قبل النشاط:</b> أقدّم صور الأبنية — أُظهر الصورة، أقول اسم المكان، يعيدونه، ثم أعلّقها على اللوح، بحيث تكون الأماكن جاهزة على الخريطة. ثم أشرح كيفية السؤال: أعطيهم السؤال كاملًا والكلمة التي يستبدلونها (اسم المكان). أكتب السؤال على اللوح <b>عدا آخر كلمة</b> وأضع صورة مكان مكانها — صورتين أو ثلاثًا — ونقرأها جماعيًا كل مرة (ترديد أوديو-لينغوال). ثم أوزّع البطاقات المرقّمة: كل طالب يسأل عن <b>الكلمة المكتوبة بخط غامق</b> على بطاقته ويكتب السؤال كاملًا بنفسه، وأنا أجهّز اللوح للعبة (خريطة البلدة وأعمدة المجموعات الست).</p>
-      <div class="cmds"><span class="cmd">How can I get to the school?</span><span class="cmd">Ask about the way to the zoo.</span><span class="cmd">Go straight on. Turn left.</span></div>
-      <div class="ans"><b>التكويني:</b> بطاقات الأسئلة المرقّمة — ست مجموعات × 8 بطاقات.</div>
-      <div class="ans"><b>حل التكويني:</b> السؤال الكامل على بطاقة كل مجموعة:<br>A — How can I get to the school?<br>B — How can I get to the zoo?<br>C — How can I get to the hospital?<br>D — How can I get to the museum?<br>E — How can I get to the hotel?<br>F — How can I get to the cinema?</div>
+      <div class="shead"><div class="sname">Activity 3 · Pronunciation<small>النشاط الثالث — اللفظ /ŋ/ · كتاب الطالب ص57</small></div><div class="min">9 د</div></div>
+      <p class="do">أكتب الكلمات الأربع على اللوح، أشغّل مقطع اللفظ فيسمعون ويكرّرون <b>مبالغين بالصوت الأخير</b>. ثم يصيدون أزواجًا في نصّ ناتالي (كتاب الأنشطة ص49) الكلماتَ المنتهية بـ<b>ng</b> ويخطّون تحتها. <b>لعبة التمييز:</b> أقول كلمة — إن انتهت بالصوت يشيرون إلى الكلمة على اللوح، وإن لم تنتهِ يهزّون رؤوسهم. وكلمة <b>strange-looking</b> أمثّلها بنفسي: أخبّئ رأسي داخل الجاكيت وأقول الجملة.</p>
+      <div class="cmds"><span class="cmd">sing</span><span class="cmd">song</span><span class="cmd">wrong</span><span class="cmd">hang</span><span class="cmd">Listen and repeat.</span><span class="cmd">Now I'm strange-looking.</span></div>
+      <div class="ans"><b>التكويني:</b> يكتبون الكلمات المنتهية بصوت /ŋ/ في نصّ ناتالي ويقرؤونها بصوت عالٍ — المسموح خطأ واحد فقط.</div>
+      <div class="ans"><b>حل التكويني:</b> ثلاث كلمات فقط:<br>amazing<br>looking (strange-looking)<br>pudding</div>
     </div>
-
     <div class="stage">
-      <div class="shead"><div class="sname">Final Assessment<small>التقويم النهائي — فردي · عند خريطة اللوح</small></div><div class="min">15 د</div></div>
-      <p class="do"><b>اللعبة هي النهائي:</b> أصحاب الحرف نفسه مجموعة — «من يحمل A؟» يرفع يده، ثم B ثم C… أستدعي أصحاب الرقم 1 للأمام وأشرح لهم اللعبة: صورة مكان بجانب السؤال المكتوب على اللوح، الطالب يقول السؤال ثم يعطي <b>خطوة اتجاه واحدة فقط</b> — لا الطريق كاملًا — ويحرّك الشخصية خطوة على الخريطة؛ الصحيح يكسب نقطة لفريقه (ملصقة في عموده). ثم أخرج الرقم 2 ثم 3… وحين يبقى <b>5 دقائق</b> من الحصة أوقف اللعبة.</p>
-      <div class="cmds"><span class="cmd">How can I get to the cinema?</span><span class="cmd">Go straight on. Turn right. Go past the hospital.</span></div>
+      <div class="shead"><div class="sname">Final Assessment<small>التقويم النهائي — فردي · البطاقات المطوية</small></div><div class="min">5 د</div></div>
+      <p class="do"><b>الفاينل داخل البطاقات من أول الحصة:</b> أطلب فتح الطيّات — كل طالب يفتح بطاقته ويحلّ <b>السؤالين</b> داخلها فراديًا، ومعهم <b>دقيقتان</b> (مؤقّت الدقيقتين بالمشغّل). أجمع البطاقات — الأسماء مكتوبة على الغلاف — وأجمع نقاط الفرق على اللوح وأعلن <b>الفريق الفائز</b>.</p>
+      <div class="cmds"><span class="cmd">Open your cards and answer the two questions inside.</span><span class="cmd">You have two minutes.</span></div>
+      <div class="ans"><b>نماذج البطاقات وحلولها:</b><br>A — lemon juice → sour · sing<br>B — curry → spicy · pudding<br>C — cake → sweet · song<br>D — pineapple → juicy · looking<br>E — coffee → bitter · amazing<br>F — bread → fresh · hang</div>
     </div>
-
     <div class="stage">
-      <div class="shead"><div class="sname">Closure<small>الخاتمة</small></div><div class="min">2 د</div></div>
-      <ol class="beats">
-        <li><b>إعادة الاتجاهات:</b> أشير إلى الإشارات الخمس واحدة واحدة، والصفّ يقول كل عبارة ويفعل حركتها معًا.</li>
-        <li><b>إعلان الفائز:</b> نعدّ أعمدة الملصقات على اللوح — أطول عمود هو المجموعة الفائزة.</li>
-        <li><b>الشهادات:</b> أوزّع الشهادات على أعضاء المجموعة الفائزة، والصفّ كلّه يصفّق لهم.</li>
-      </ol>
+      <div class="shead"><div class="sname">Closure<small>الإغلاق — تلخيص مني فقط</small></div><div class="min">3 د</div></div>
+      <p class="do">ألخّص <b>بنفسي فقط</b>: «تعلّمنا اليوم عن الأكل، وتعلّمنا صفات» وأعدّ الصفات الستّ بسرعة <b>من الصور</b> المعلّقة على اللوح، وأختم بصوت /ŋ/. ثم <b>التكريم</b>: شهادة لكل عضو في الفريق الفائز، والصفّ كلّه يصفّق لهم.</p>
+      <div class="cmds"><span class="cmd">Today we learned about food.</span><span class="cmd">We learned adjectives: juicy, sour, spicy, bitter, sweet, fresh.</span><span class="cmd">And we learned the sound /ŋ/: sing, song, wrong, hang.</span></div>
     </div>
-
-    <div class="stage warn">
-      <div class="shead"><div class="sname">Time Rule<small>قاعدة نقص الوقت</small></div><div class="min">ثابتة</div></div>
-      <p class="do"><b>أظلم التمرين الأخير عن قصد</b> — أختصر من وقته هو إن ضاق الوقت — ولا أمسّ اللعبة أبدًا: <b>اللعبة أهم</b> (حسب الأستاذ طلال).</p>
+    <div class="stage">
+      <div class="shead"><div class="sname">Time Rule<small>قاعدة نقص الوقت</small></div><div class="min">ثابتة د</div></div>
+      <p class="do"><b>أختصر من النشاط الأخير (اللفظ) إن ضاق الوقت</b> — ولا أمسّ الفاينل أبدًا: <b>اللعبة والبطاقات أهم</b> (حسب الأستاذ طلال).</p>
     </div>
-
   </div>
   <div id="list"></div>
   <div class="foot">أداة خاصة بالمعلّم · تُحدَّث عن بُعد</div>
@@ -261,16 +286,16 @@ try{if(window.AndroidPlayer){const t=AndroidPlayer.getTracks();if(t){const d=JSO
 fetch('tracks.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{const playing=[...document.querySelectorAll('audio')].some(a=>!a.paused);if(d&&((d.groups&&d.groups.length)||(d.tracks&&d.tracks.length))&&!playing)render(d);}).catch(()=>{});
 </script>
 <script>
-/* ===== خط زمن الدرس: 40 دقيقة، يبدأ بزر ويُحفظ وقت البدء في localStorage ===== */
+/* ===== خط زمن الدرس: 45 دقيقة، يبدأ بزر ويُحفظ وقت البدء في localStorage ===== */
 const STAGES=[
- {en:'Warm-up',min:2},
- {en:'Objective 1',min:7},
- {en:'Objective 2',min:7},
- {en:'Objective 3',min:7},
- {en:'Final Assessment',min:15},
- {en:'Closure',min:2}
+ {en:'Warm-up',min:4},
+ {en:'Activity 1 · Listening',min:15},
+ {en:'Activity 2 · Role Play',min:9},
+ {en:'Activity 3 · Pronunciation',min:9},
+ {en:'Final Assessment',min:5},
+ {en:'Closure',min:3}
 ];
-const TOTAL_S=40*60, KEY='lesson_start_ts';
+const TOTAL_S=45*60, KEY='lesson_start_ts';
 const barEl=document.getElementById('lBar'), stepsEl=document.getElementById('lSteps'),
       stageEl=document.getElementById('lStage'), timeEl=document.getElementById('lTime'),
       ptrEl=document.getElementById('lPointer'),
